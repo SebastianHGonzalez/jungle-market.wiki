@@ -5,7 +5,7 @@ event based store clients tracking service
 ## Table of contents
 
 - Documentation
-  - [Use Cases](./Use-cases.md)
+  - [Use Cases](./Use-cases)
   - [Architecture]()
 - Development
   - [Repository](https://github.com/SebastianHGonzalez/jungle-market)
