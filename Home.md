@@ -1,3 +1,12 @@
 # Jungle market
 
 event based store clients tracking service
+
+## Table of contents
+
+- Documentation
+  - [Use Cases]()
+  - [Architecture]()
+- Development
+  - [Repository](https://github.com/SebastianHGonzalez/jungle-market)
+  - [Trello](https://trello.com/b/nQTxiAt2/jungle-market)
