@@ -5,6 +5,7 @@ event based store clients tracking service
 ## Table of contents
 
 - Documentation
+  - [Scope](./Scope)
   - [Use Cases](./Use-cases)
   - [Architecture](./Architecture)
 - Development
