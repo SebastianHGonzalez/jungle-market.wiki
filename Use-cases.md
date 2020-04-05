@@ -1,8 +1,15 @@
 # Jungle market
 
+## Roles
+
+- Client
+- Operator
+
 ## Use cases
 
-### 001 - Client buys a product
+### Client uses cases
+
+#### CL-001 - Client buys a product
 
 | Client | System |
 |---|---|
@@ -15,7 +22,7 @@
 |   | The client's shopping cart is closed |
 |   | The client is removed from the store |
 
-### 002 - Client buys multiple products
+#### CL-002 - Client buys multiple products
 
 | Client | System |
 |---|---|
@@ -32,7 +39,7 @@
 |   | The client's shopping cart is closed |
 |   | The client is removed from the store |
 
-### 003 - Client leaves with no products
+#### CL-003 - Client leaves with no products
 
 | Client | System |
 |---|---|
@@ -46,3 +53,13 @@
 | Leaves the store |   |
 |   | The client's shopping cart is canceled |
 |   | The client is removed from the store |
+
+### Operator
+
+#### BO-001 Operator checks store clients
+
+| Operator | System |
+|---|---|
+| Checks store state  |   |
+|   | Fetchs the which clients are in the store |
+|   | Displays which clients are in the store |
