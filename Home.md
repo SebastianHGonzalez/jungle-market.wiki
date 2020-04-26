@@ -1,4 +1,6 @@
-# Jungle market
+# Jungle market 
+
+![alt text](./logo.svg "Logo")
 
 event based store clients tracking service
 
