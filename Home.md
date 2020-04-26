@@ -6,11 +6,13 @@ event based store clients tracking service
 
 
 ## Table of contents
-
 - Documentation
   - [Vision and scope](./Scope)
-  - [Use Cases](./Use-cases)
+  - [General use cases](./Use-cases)
   - [Architecture](./Architecture)
-- Development
+
+## Development
   - [Repository](https://github.com/SebastianHGonzalez/jungle-market)
-  - [Trello](https://trello.com/b/nQTxiAt2/jungle-market)
+
+## Planning
+ - [Trello](https://trello.com/b/nQTxiAt2/jungle-market)
