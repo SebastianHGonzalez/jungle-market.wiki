@@ -1,11 +1,14 @@
 # Jungle market
-
+logo (Needs completing)
 event based store clients tracking service
+
+## Objective (Needs completing)
+
 
 ## Table of contents
 
 - Documentation
-  - [Scope](./Scope)
+  - [Vision and scope](./Scope)
   - [Use Cases](./Use-cases)
   - [Architecture](./Architecture)
 - Development
