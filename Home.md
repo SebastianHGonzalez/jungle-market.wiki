@@ -7,7 +7,7 @@ event based store clients tracking service
 
 ## Table of contents
 - Documentation
-  - [Vision and scope](./Scope)
+  - [Vision and scope](./Vision-and-scope)
   - [General use cases](./Use-cases)
   - [Architecture](./Architecture)
 
