@@ -11,4 +11,3 @@ This system tracks client activity on grocery store.
 - Client pick-up a product
 - Client drops a product
 - Client leaves the store
-

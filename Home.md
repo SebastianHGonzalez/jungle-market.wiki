@@ -14,6 +14,7 @@ The primary objective of Jungle Market is to provide to the customers a better s
   - [Vision and scope](./Vision-and-scope)
   - [General use cases](./General-use-cases)
   - [Architecture](./Architecture)
+  - [Checkpoints](./Checkpoints)
 
 ## Development
 
