@@ -4,8 +4,9 @@
 
 event based store clients tracking service
 
-## Objective (Needs completing)
+## Objective
 
+The primary objective of Jungle Market is to provide to the customers a better shopping experience by automating the checkout process.
 
 ## Table of contents
 - Documentation
