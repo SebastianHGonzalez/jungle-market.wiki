@@ -27,3 +27,4 @@ The primary objective of Jungle Market is to provide to the customers a better s
 ## Presentations
 
 - [Proof of concept](./proof-of-concept-presentation.pdf)
+- [Checkpoint 5](./checkpoint-5-presentation.pdf)
